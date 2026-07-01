@@ -1,0 +1,33 @@
+SYNTHETIC SAMPLE DATA - Hypertension Overview
+
+Disclaimer: This is synthetic demo content for a portfolio project. It is not real
+clinical guidance and must not be used for medical decisions.
+
+Definition (Demo Content)
+--------------------------
+In this synthetic knowledge base, hypertension ("demo high blood pressure") is a
+fictional condition where the force of blood against artery walls is recorded as
+consistently too high in the sample dataset.
+
+Fictional Risk Factors
+-----------------------
+- High sodium intake, per the synthetic demo notes.
+- Obesity, as recorded in the fictional cohort.
+- Chronic stress, in the synthetic sample records.
+- Smoking, per the demo dataset entries.
+
+Synthetic Symptoms
+-------------------
+Most synthetic demo records show no symptoms until fictional complications occur.
+Some synthetic entries mention headaches or shortness of breath as demo symptoms.
+
+Fictional Management Notes
+---------------------------
+1. Reduce sodium intake (synthetic dietary guidance).
+2. Regular physical activity (demo lifestyle note).
+3. Fictional medications such as "demo ACE inhibitors" appear in the sample formulary.
+4. Routine synthetic blood pressure monitoring.
+
+This document is intentionally limited to overview-level fictional content so that
+questions about hypertension complications require a follow-up retrieval against a
+different synthetic document in this sample corpus.

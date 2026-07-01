@@ -1,0 +1,27 @@
+SYNTHETIC SAMPLE DATA - Fictional Contract Remedies (Demo Corpus)
+
+Disclaimer: Synthetic demo content only, not real legal advice, not tied to any real
+jurisdiction or case.
+
+Fictional Remedies for "Demo Breach"
+--------------------------------------
+The synthetic demo dataset defines the following fictional remedies for a "demo breach"
+of a fictional demo contract:
+
+1. Fictional "demo damages" - a fictional monetary award in the synthetic scenario.
+2. Fictional "demo specific performance" - a fictional order to perform the fictional
+   contract terms.
+3. Fictional "demo rescission" - fictional cancellation of the demo contract.
+4. Fictional "demo restitution" - fictional return of any fictional benefit conferred.
+
+Fictional Limitation Periods
+-------------------------------
+In this wholly synthetic demo world, a fictional "demo limitation period" of six
+fictional years applies to fictional demo breach claims, per the synthetic sample
+dataset (not a real statute of limitations in any real jurisdiction).
+
+Purpose in This Demo
+-----------------------
+This document exists to be the second-hop synthetic source needed to fully answer a
+research question about breach consequences, after `contract_basics.md` is retrieved
+first, demonstrating the agentic planner's iterative sub-query refinement.

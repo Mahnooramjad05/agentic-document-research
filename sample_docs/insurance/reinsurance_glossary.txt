@@ -1,0 +1,23 @@
+SYNTHETIC SAMPLE DATA - Fictional Reinsurance Glossary (Demo Corpus)
+
+Disclaimer: Entirely fictional terms invented for this sample dataset. Not real
+reinsurance market terminology or advice.
+
+Fictional Term: "Demo-Treaty-RX3"
+------------------------------------
+"Demo-Treaty-RX3" is a wholly fictional reinsurance treaty name invented for this
+sample corpus. It does not exist in the real world. In this synthetic scenario, a demo
+cedant transfers fictional risk to a demo reinsurer under "Demo-Treaty-RX3" terms.
+
+Fictional Terms (Not Real)
+------------------------------
+- Fictional "demo retention" of 500,000 fictional currency units.
+- Fictional "demo ceding commission" of 12% in the sample dataset.
+- Fictional "demo loss ratio cap" of 75% per the synthetic treaty text.
+
+Purpose in This Demo
+-----------------------
+The rare token "Demo-Treaty-RX3" is used in tests to prove that BM25 keyword search
+can surface an exact-term match for a made-up treaty code that a purely dense
+embedding search might rank lower, mirroring the "Zynthex-9" and "Demo-License-QX7"
+examples in the other two sample domains.

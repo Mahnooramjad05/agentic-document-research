@@ -1,0 +1,21 @@
+SYNTHETIC SAMPLE DATA - Fictional IP Licensing Notes (Demo Corpus)
+
+Disclaimer: Entirely fictional, invented for this sample dataset. Not real IP law.
+
+Fictional License Type: "Demo-License-QX7"
+---------------------------------------------
+"Demo-License-QX7" is a wholly fictional license type invented for this sample corpus.
+It does not exist in real intellectual property law. In this synthetic scenario, a
+demo licensor grants a demo licensee fictional rights to use a fictional demo work.
+
+Fictional Terms (Not Real)
+-----------------------------
+- Fictional "demo royalty" of 5% of fictional net revenue, per the sample dataset.
+- Fictional "demo exclusivity" limited to a fictional demo territory.
+- Fictional "demo termination for convenience" with 30 fictional days notice.
+
+Purpose in This Demo
+-----------------------
+The rare token "Demo-License-QX7" is used in tests to prove that BM25 keyword search
+can surface an exact-term match for a made-up license code that a purely dense
+embedding search might rank lower, mirroring the medical corpus's "Zynthex-9" example.

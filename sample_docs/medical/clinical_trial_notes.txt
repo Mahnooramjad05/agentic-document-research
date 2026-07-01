@@ -1,0 +1,23 @@
+SYNTHETIC SAMPLE DATA - Fictional Clinical Trial Notes (Demo Corpus)
+
+Disclaimer: Entirely fictional trial, fictional drug name, fictional results. Created
+only to give the hybrid retrieval + reranking demo a document with distinctive keyword
+terms (drug code names) that pure dense retrieval might under-rank versus BM25.
+
+Fictional Trial: "Demo-Trial-ZX9" for a synthetic compound "Zynthex-9"
+------------------------------------------------------------------------
+Zynthex-9 is a wholly fictional compound invented for this sample dataset. It does not
+exist in the real world. In the synthetic trial narrative, Zynthex-9 was tested against
+a placebo in a fictional cohort of demo patients with synthetic type 2 diabetes records.
+
+Fictional Results (Not Real)
+------------------------------
+- Synthetic HbA1c reduction of 1.2 points reported in the fictional trial summary.
+- Fictional mild gastrointestinal side effects reported in 8% of the demo cohort.
+- No fictional serious adverse events recorded in this synthetic dataset.
+
+Purpose in This Demo
+----------------------
+The rare token "Zynthex-9" is used in tests to prove that BM25 keyword search can
+surface an exact-term match that a purely dense/embedding search might rank lower,
+demonstrating the value of hybrid retrieval and score fusion in this project.

@@ -1,0 +1,28 @@
+SYNTHETIC SAMPLE DATA - Fictional Claims Process (Demo Corpus)
+
+Disclaimer: Synthetic demo content only. Not a real insurer's claims process.
+
+Fictional Claims Steps
+-------------------------
+The synthetic demo dataset defines the following fictional steps for a "demo claim":
+
+1. Fictional "demo notice of loss" - the fictional demo policyholder reports a
+   fictional loss.
+2. Fictional "demo claim investigation" - a fictional demo adjuster reviews the
+   fictional loss.
+3. Fictional "demo settlement offer" - a fictional payout amount is fictionally
+   proposed.
+4. Fictional "demo claim closure" - the fictional demo claim is fictionally closed.
+
+Fictional Timelines
+----------------------
+In this wholly synthetic demo world, a fictional "demo response window" of 15
+fictional business days applies to the fictional notice-of-loss step, per the sample
+dataset (not a real regulatory timeline).
+
+Purpose in This Demo
+-----------------------
+This document exists to be the second-hop synthetic source needed to fully answer a
+research question about claims handling, after `policy_basics.md` is retrieved first,
+demonstrating the agentic planner's iterative sub-query refinement in the insurance
+domain, mirroring the medical and legal corpora.
